@@ -723,5 +723,10 @@
     "setId": "sv3",
     "date": "2026-11-27",
     "format": "video"
+  },
+  {
+    "setId": "sv2",
+    "date": "2026-11-28",
+    "format": "video"
   }
 ]

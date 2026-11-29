@@ -695,7 +695,9 @@
         "ex"
       ],
       "setName": "Scarlet & Violet",
-      "artUrl": "https://images.pokemontcg.io/sv1/224_hires.png"
+      "artUrl": "https://images.pokemontcg.io/sv1/224_hires.png",
+      "justTcgCardId": "29729582-8a79-5147-89c6-e6909c86d223",
+      "justTcgNmHoloVariantId": "9dc2ad7a-57db-57ab-af2f-78f6ecf5ee59"
     },
     {
       "id": "sv1-225",

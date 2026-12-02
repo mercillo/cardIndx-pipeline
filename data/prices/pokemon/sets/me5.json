@@ -83,6 +83,18 @@
       "max30d": 147.66,
       "minAllTime": 133.84,
       "maxAllTime": 401.67
+    },
+    "2026-12-02": {
+      "price": 136.02,
+      "change7d": 6.18,
+      "change30d": -2.01,
+      "change90d": -31.28,
+      "min7d": 128.1,
+      "max7d": 136.4,
+      "min30d": 126.95,
+      "max30d": 138.81,
+      "minAllTime": 126.95,
+      "maxAllTime": 401.67
     }
   },
   "me5-120": {
@@ -168,6 +180,18 @@
       "min30d": 118.41,
       "max30d": 138.34,
       "minAllTime": 118.41,
+      "maxAllTime": 365.33
+    },
+    "2026-12-02": {
+      "price": 122.42,
+      "change7d": 6.36,
+      "change30d": -2.66,
+      "change90d": -23.01,
+      "min7d": 115.1,
+      "max7d": 122.83,
+      "min30d": 95.71,
+      "max30d": 125.76,
+      "minAllTime": 95.71,
       "maxAllTime": 365.33
     }
   },
@@ -255,6 +279,18 @@
       "max30d": 63.28,
       "minAllTime": 57.25,
       "maxAllTime": 200
+    },
+    "2026-12-02": {
+      "price": 58.17,
+      "change7d": 2.86,
+      "change30d": -2.84,
+      "change90d": -33.58,
+      "min7d": 56.55,
+      "max7d": 58.26,
+      "min30d": 56.41,
+      "max30d": 60.06,
+      "minAllTime": 56.41,
+      "maxAllTime": 200
     }
   },
   "me5-114": {
@@ -340,6 +376,18 @@
       "min30d": 32.79,
       "max30d": 41.3,
       "minAllTime": 32.79,
+      "maxAllTime": 171.34
+    },
+    "2026-12-02": {
+      "price": 33.12,
+      "change7d": 1.63,
+      "change30d": -4.25,
+      "change90d": -43.21,
+      "min7d": 32.59,
+      "max7d": 33.45,
+      "min30d": 31.97,
+      "max30d": 34.65,
+      "minAllTime": 31.97,
       "maxAllTime": 171.34
     }
   },
@@ -427,6 +475,18 @@
       "max30d": 35.03,
       "minAllTime": 28.9,
       "maxAllTime": 110
+    },
+    "2026-12-02": {
+      "price": 27.96,
+      "change7d": 0.61,
+      "change30d": -10.61,
+      "change90d": -36.88,
+      "min7d": 27.79,
+      "max7d": 28.32,
+      "min30d": 27.75,
+      "max30d": 32.03,
+      "minAllTime": 27.75,
+      "maxAllTime": 110
     }
   },
   "me5-119": {
@@ -512,6 +572,18 @@
       "min30d": 24.37,
       "max30d": 26.82,
       "minAllTime": 24.37,
+      "maxAllTime": 84.2
+    },
+    "2026-12-02": {
+      "price": 24.13,
+      "change7d": -2.66,
+      "change30d": -7.51,
+      "change90d": -31.43,
+      "min7d": 23.51,
+      "max7d": 25.41,
+      "min30d": 23.51,
+      "max30d": 26.25,
+      "minAllTime": 23.51,
       "maxAllTime": 84.2
     }
   },
@@ -599,6 +671,18 @@
       "max30d": 10.61,
       "minAllTime": 8.71,
       "maxAllTime": 75
+    },
+    "2026-12-02": {
+      "price": 7.03,
+      "change7d": 11.94,
+      "change30d": -27.45,
+      "change90d": -54.38,
+      "min7d": 6.05,
+      "max7d": 7.24,
+      "min30d": 6.05,
+      "max30d": 9.69,
+      "minAllTime": 6.05,
+      "maxAllTime": 75
     }
   },
   "me5-118": {
@@ -684,6 +768,18 @@
       "min30d": 21.22,
       "max30d": 24.7,
       "minAllTime": 21.22,
+      "maxAllTime": 47
+    },
+    "2026-12-02": {
+      "price": 17.1,
+      "change7d": 3.39,
+      "change30d": -20.69,
+      "change90d": -37.91,
+      "min7d": 16.06,
+      "max7d": 17.1,
+      "min30d": 16.06,
+      "max30d": 22.08,
+      "minAllTime": 16.06,
       "maxAllTime": 47
     }
   },
@@ -771,6 +867,18 @@
       "max30d": 7.06,
       "minAllTime": 4.75,
       "maxAllTime": 28.79
+    },
+    "2026-12-02": {
+      "price": 4.84,
+      "change7d": 12.56,
+      "change30d": -17.97,
+      "change90d": -51.7,
+      "min7d": 4.26,
+      "max7d": 4.92,
+      "min30d": 4.26,
+      "max30d": 5.99,
+      "minAllTime": 4.26,
+      "maxAllTime": 28.79
     }
   },
   "me5-87": {
@@ -856,6 +964,18 @@
       "min30d": 3.25,
       "max30d": 5.23,
       "minAllTime": 3.25,
+      "maxAllTime": 34.99
+    },
+    "2026-12-02": {
+      "price": 3.35,
+      "change7d": -11.14,
+      "change30d": -14.97,
+      "change90d": -54.11,
+      "min7d": 3.23,
+      "max7d": 3.84,
+      "min30d": 3.18,
+      "max30d": 4.21,
+      "minAllTime": 3.18,
       "maxAllTime": 34.99
     }
   },
@@ -943,6 +1063,18 @@
       "max30d": 7.26,
       "minAllTime": 5.38,
       "maxAllTime": 28.62
+    },
+    "2026-12-02": {
+      "price": 5.87,
+      "change7d": -7.41,
+      "change30d": -14.06,
+      "change90d": -42.28,
+      "min7d": 5.73,
+      "max7d": 6.43,
+      "min30d": 5.73,
+      "max30d": 7.17,
+      "minAllTime": 5.38,
+      "maxAllTime": 28.62
     }
   },
   "me5-109": {
@@ -1028,6 +1160,18 @@
       "min30d": 5.24,
       "max30d": 7.31,
       "minAllTime": 5.24,
+      "maxAllTime": 35.74
+    },
+    "2026-12-02": {
+      "price": 6.01,
+      "change7d": -0.83,
+      "change30d": -17.78,
+      "change90d": -24.59,
+      "min7d": 5.74,
+      "max7d": 6.3,
+      "min30d": 4.71,
+      "max30d": 7.31,
+      "minAllTime": 4.71,
       "maxAllTime": 35.74
     }
   },
@@ -1177,6 +1321,18 @@
       "max30d": 6.4,
       "minAllTime": 4.88,
       "maxAllTime": 19.98
+    },
+    "2026-12-02": {
+      "price": 4.63,
+      "change7d": 4.51,
+      "change30d": -17.32,
+      "change90d": -39.24,
+      "min7d": 4.19,
+      "max7d": 4.73,
+      "min30d": 4.19,
+      "max30d": 5.73,
+      "minAllTime": 4.19,
+      "maxAllTime": 19.98
     }
   },
   "me5-103": {
@@ -1263,6 +1419,18 @@
       "max30d": 4.67,
       "minAllTime": 3.28,
       "maxAllTime": 15.89
+    },
+    "2026-12-02": {
+      "price": 3.29,
+      "change7d": 7.87,
+      "change30d": -11.08,
+      "change90d": -53.33,
+      "min7d": 2.99,
+      "max7d": 3.45,
+      "min30d": 2.89,
+      "max30d": 4.17,
+      "minAllTime": 2.89,
+      "maxAllTime": 15.89
     }
   },
   "me5-98": {
@@ -1289,6 +1457,20 @@
       "max30d": 6.69,
       "minAllTime": 4.94,
       "maxAllTime": 35
+    }
+  },
+  "me5-88": {
+    "2026-12-02": {
+      "price": 1.95,
+      "change7d": 0.52,
+      "change30d": -5.34,
+      "change90d": -51.85,
+      "min7d": 1.57,
+      "max7d": 2.03,
+      "min30d": 1.41,
+      "max30d": 2.63,
+      "minAllTime": 1.41,
+      "maxAllTime": 79.98
     }
   }
 }

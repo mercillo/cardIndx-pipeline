@@ -296,7 +296,9 @@
         "Stage 2"
       ],
       "setName": "Pitch Black",
-      "artUrl": "https://images.scrydex.com/pokemon/me5-88/large"
+      "artUrl": "https://images.scrydex.com/pokemon/me5-88/large",
+      "justTcgCardId": "518c7aee-3958-5f7b-a7fb-2080c7008e3a",
+      "justTcgNmHoloVariantId": "d642252c-8ca0-53c7-b767-09151a497b3d"
     },
     {
       "id": "me5-89",

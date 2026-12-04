@@ -733,7 +733,9 @@
       "cardNumber": "91",
       "rarity": "Illustration Rare",
       "setName": "Perfect Order",
-      "artUrl": "https://images.scrydex.com/pokemon/me3-91/large"
+      "artUrl": "https://images.scrydex.com/pokemon/me3-91/large",
+      "justTcgCardId": "37a03537-95d2-5412-aef3-3eea7f7d0e27",
+      "justTcgNmHoloVariantId": "6647591f-ded5-5acb-9655-7e42dc94b1fc"
     },
     {
       "id": "me3-92",
@@ -767,7 +769,9 @@
       "cardNumber": "95",
       "rarity": "Illustration Rare",
       "setName": "Perfect Order",
-      "artUrl": "https://images.scrydex.com/pokemon/me3-95/large"
+      "artUrl": "https://images.scrydex.com/pokemon/me3-95/large",
+      "justTcgCardId": "61a89ac4-8eb3-5221-993d-bf4fdb21b010",
+      "justTcgNmHoloVariantId": "573420df-4d31-5aba-b8a4-50595f584d05"
     },
     {
       "id": "me3-96",

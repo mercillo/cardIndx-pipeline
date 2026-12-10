@@ -768,5 +768,10 @@
     "setId": "rsv10pt5",
     "date": "2026-12-08",
     "format": "video"
+  },
+  {
+    "setId": "sv10",
+    "date": "2026-12-10",
+    "format": "video"
   }
 ]

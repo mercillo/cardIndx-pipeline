@@ -1773,7 +1773,9 @@
       "cardNumber": "220",
       "rarity": "Ultra Rare",
       "setName": "Surging Sparks",
-      "artUrl": "https://images.pokemontcg.io/sv8/220_hires.png"
+      "artUrl": "https://images.pokemontcg.io/sv8/220_hires.png",
+      "justTcgCardId": "eff7e36f-f22d-5914-ba99-5f67a8039411",
+      "justTcgNmHoloVariantId": "e0cdd16c-899c-5671-a3ec-a6c8d795a230"
     },
     {
       "id": "sv8-221",

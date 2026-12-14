@@ -788,5 +788,10 @@
     "setId": "sv8",
     "date": "2026-12-13",
     "format": "video"
+  },
+  {
+    "setId": "sv7",
+    "date": "2026-12-14",
+    "format": "video"
   }
 ]

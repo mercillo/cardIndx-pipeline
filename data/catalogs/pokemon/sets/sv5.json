@@ -378,7 +378,9 @@
         "ACE SPEC"
       ],
       "setName": "Temporal Forces",
-      "artUrl": "https://images.pokemontcg.io/sv5/152_hires.png"
+      "artUrl": "https://images.pokemontcg.io/sv5/152_hires.png",
+      "justTcgCardId": "0ef27e94-eee4-52a0-97b6-d201f44f5bcc",
+      "justTcgNmHoloVariantId": "f464d910-e75f-5fd7-a8c4-a9ef7b69d54d"
     },
     {
       "id": "sv5-153",
@@ -1020,7 +1022,9 @@
         "Supporter"
       ],
       "setName": "Temporal Forces",
-      "artUrl": "https://images.pokemontcg.io/sv5/209_hires.png"
+      "artUrl": "https://images.pokemontcg.io/sv5/209_hires.png",
+      "justTcgCardId": "40613ecd-b2ae-5fd3-b60d-535e54da9467",
+      "justTcgNmHoloVariantId": "d4b84014-7b03-585e-b6a7-c6a944e4525b"
     },
     {
       "id": "sv5-210",

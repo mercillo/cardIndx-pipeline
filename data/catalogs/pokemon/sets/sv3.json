@@ -551,7 +551,9 @@
         "Tera"
       ],
       "setName": "Obsidian Flames",
-      "artUrl": "https://images.pokemontcg.io/sv3/211_hires.png"
+      "artUrl": "https://images.pokemontcg.io/sv3/211_hires.png",
+      "justTcgCardId": "53c7c0f1-a28f-57f9-8643-334aa11b34e9",
+      "justTcgNmHoloVariantId": "fbe6cd6b-68df-5c6a-b8d7-d0a6dd981986"
     },
     {
       "id": "sv3-212",

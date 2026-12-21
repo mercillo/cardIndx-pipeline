@@ -823,5 +823,10 @@
     "setId": "sv3pt5",
     "date": "2026-12-20",
     "format": "video"
+  },
+  {
+    "setId": "sv3",
+    "date": "2026-12-21",
+    "format": "video"
   }
 ]

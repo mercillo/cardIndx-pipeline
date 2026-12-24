@@ -838,5 +838,10 @@
     "setId": "sv1",
     "date": "2026-12-23",
     "format": "video"
+  },
+  {
+    "setId": "swsh12pt5",
+    "date": "2026-12-24",
+    "format": "video"
   }
 ]

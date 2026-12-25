@@ -71,6 +71,18 @@
       "max30d": 453.08,
       "minAllTime": 254.49,
       "maxAllTime": 543.95
+    },
+    "2026-12-25": {
+      "price": 424.66,
+      "change7d": 1.24,
+      "change30d": 0.34,
+      "change90d": -18.18,
+      "min7d": 418.21,
+      "max7d": 424.66,
+      "min30d": 412.82,
+      "max30d": 424.66,
+      "minAllTime": 254.49,
+      "maxAllTime": 543.95
     }
   },
   "swsh12-202": {
@@ -145,6 +157,18 @@
       "max30d": 40.6,
       "minAllTime": 23.13,
       "maxAllTime": 42.77
+    },
+    "2026-12-25": {
+      "price": 43.38,
+      "change7d": -0.28,
+      "change30d": 9.13,
+      "change90d": 11.55,
+      "min7d": 43.38,
+      "max7d": 43.67,
+      "min30d": 39.57,
+      "max30d": 44.74,
+      "minAllTime": 23.13,
+      "maxAllTime": 44.74
     }
   },
   "swsh12-177": {
@@ -217,6 +241,18 @@
       "max7d": 28.05,
       "min30d": 27.82,
       "max30d": 29.35,
+      "minAllTime": 16.87,
+      "maxAllTime": 33.68
+    },
+    "2026-12-25": {
+      "price": 26.91,
+      "change7d": -1.46,
+      "change30d": -3.93,
+      "change90d": -10.95,
+      "min7d": 26.84,
+      "max7d": 27.31,
+      "min30d": 26.84,
+      "max30d": 28.77,
       "minAllTime": 16.87,
       "maxAllTime": 33.68
     }
@@ -293,6 +329,18 @@
       "max30d": 23.69,
       "minAllTime": 14.79,
       "maxAllTime": 32.75
+    },
+    "2026-12-25": {
+      "price": 19.26,
+      "change7d": 2.5,
+      "change30d": -6.32,
+      "change90d": -28.48,
+      "min7d": 18.79,
+      "max7d": 19.39,
+      "min30d": 18.2,
+      "max30d": 20.56,
+      "minAllTime": 14.79,
+      "maxAllTime": 32.75
     }
   },
   "swsh12-197": {
@@ -365,6 +413,18 @@
       "max7d": 22.3,
       "min30d": 21.21,
       "max30d": 23.86,
+      "minAllTime": 13.28,
+      "maxAllTime": 28.73
+    },
+    "2026-12-25": {
+      "price": 23.18,
+      "change7d": -0.43,
+      "change30d": 8.07,
+      "change90d": -2.61,
+      "min7d": 23.18,
+      "max7d": 23.37,
+      "min30d": 21.22,
+      "max30d": 23.91,
       "minAllTime": 13.28,
       "maxAllTime": 28.73
     }
@@ -441,6 +501,18 @@
       "max30d": 27.57,
       "minAllTime": 12.7,
       "maxAllTime": 32.25
+    },
+    "2026-12-25": {
+      "price": 31.53,
+      "change7d": 8.54,
+      "change30d": 15.45,
+      "change90d": 18.8,
+      "min7d": 29.05,
+      "max7d": 32.38,
+      "min30d": 26.85,
+      "max30d": 32.38,
+      "minAllTime": 12.7,
+      "maxAllTime": 32.38
     }
   },
   "swsh12-185": {
@@ -513,6 +585,18 @@
       "max7d": 19.52,
       "min30d": 16.23,
       "max30d": 19.52,
+      "minAllTime": 6.52,
+      "maxAllTime": 22.63
+    },
+    "2026-12-25": {
+      "price": 20.06,
+      "change7d": -7.3,
+      "change30d": 23.14,
+      "change90d": 12,
+      "min7d": 19.82,
+      "max7d": 21.73,
+      "min30d": 16.23,
+      "max30d": 21.82,
       "minAllTime": 6.52,
       "maxAllTime": 22.63
     }
@@ -589,6 +673,18 @@
       "max30d": 15.2,
       "minAllTime": 6.39,
       "maxAllTime": 20.11
+    },
+    "2026-12-25": {
+      "price": 13.14,
+      "change7d": -2.59,
+      "change30d": -7.2,
+      "change90d": -13.27,
+      "min7d": 13.14,
+      "max7d": 13.49,
+      "min30d": 13.14,
+      "max30d": 14.27,
+      "minAllTime": 6.39,
+      "maxAllTime": 20.11
     }
   },
   "swsh12-193": {
@@ -661,6 +757,18 @@
       "max7d": 11.61,
       "min30d": 11.03,
       "max30d": 13.46,
+      "minAllTime": 10.02,
+      "maxAllTime": 15.94
+    },
+    "2026-12-25": {
+      "price": 11.44,
+      "change7d": 2.42,
+      "change30d": -0.44,
+      "change90d": -11.18,
+      "min7d": 11.03,
+      "max7d": 11.46,
+      "min30d": 10.69,
+      "max30d": 11.61,
       "minAllTime": 10.02,
       "maxAllTime": 15.94
     }
@@ -737,6 +845,18 @@
       "max30d": 15.07,
       "minAllTime": 2.82,
       "maxAllTime": 17.03
+    },
+    "2026-12-25": {
+      "price": 14.89,
+      "change7d": -0.73,
+      "change30d": 15.79,
+      "change90d": 23.98,
+      "min7d": 14.65,
+      "max7d": 15.26,
+      "min30d": 12.74,
+      "max30d": 16.17,
+      "minAllTime": 2.82,
+      "maxAllTime": 17.03
     }
   },
   "swsh12-181": {
@@ -809,6 +929,18 @@
       "max7d": 9.94,
       "min30d": 9.69,
       "max30d": 10.63,
+      "minAllTime": 5.99,
+      "maxAllTime": 12.41
+    },
+    "2026-12-25": {
+      "price": 9.4,
+      "change7d": -0.84,
+      "change30d": -5.15,
+      "change90d": -15.16,
+      "min7d": 9.37,
+      "max7d": 9.5,
+      "min30d": 9.37,
+      "max30d": 10.14,
       "minAllTime": 5.99,
       "maxAllTime": 12.41
     }
@@ -885,6 +1017,18 @@
       "max30d": 13.98,
       "minAllTime": 4.51,
       "maxAllTime": 13.98
+    },
+    "2026-12-25": {
+      "price": 13.91,
+      "change7d": -0.5,
+      "change30d": 4.74,
+      "change90d": 15.05,
+      "min7d": 13.81,
+      "max7d": 14.05,
+      "min30d": 13.28,
+      "max30d": 14.22,
+      "minAllTime": 4.51,
+      "maxAllTime": 14.22
     }
   },
   "swsh12-199": {
@@ -959,6 +1103,18 @@
       "max30d": 11.37,
       "minAllTime": 6.13,
       "maxAllTime": 11.37
+    },
+    "2026-12-25": {
+      "price": 11.81,
+      "change7d": 0.6,
+      "change30d": 4.42,
+      "change90d": 17.86,
+      "min7d": 11.74,
+      "max7d": 11.81,
+      "min30d": 11.22,
+      "max30d": 11.81,
+      "minAllTime": 6.13,
+      "maxAllTime": 11.81
     }
   },
   "swsh12-212": {
@@ -1019,6 +1175,18 @@
       "max7d": 5.21,
       "min30d": 3.87,
       "max30d": 5.21,
+      "minAllTime": 3.23,
+      "maxAllTime": 11.32
+    },
+    "2026-12-25": {
+      "price": 6.22,
+      "change7d": 6.51,
+      "change30d": 24.15,
+      "change90d": 72.3,
+      "min7d": 5.84,
+      "max7d": 6.31,
+      "min30d": 5.01,
+      "max30d": 6.31,
       "minAllTime": 3.23,
       "maxAllTime": 11.32
     }
@@ -1083,6 +1251,18 @@
       "max30d": 10.64,
       "minAllTime": 4.78,
       "maxAllTime": 10.64
+    },
+    "2026-12-25": {
+      "price": 12.4,
+      "change7d": 6.99,
+      "change30d": 31.36,
+      "change90d": 42.37,
+      "min7d": 11.59,
+      "max7d": 12.4,
+      "min30d": 9.36,
+      "max30d": 12.4,
+      "minAllTime": 4.78,
+      "maxAllTime": 12.4
     }
   },
   "swsh12-201": {

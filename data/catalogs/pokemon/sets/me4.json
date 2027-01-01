@@ -893,7 +893,9 @@
       "cardNumber": "109",
       "rarity": "Ultra Rare",
       "setName": "Chaos Rising",
-      "artUrl": "https://images.scrydex.com/pokemon/me4-109/large"
+      "artUrl": "https://images.scrydex.com/pokemon/me4-109/large",
+      "justTcgCardId": "6af22b44-0293-5ecb-a8f3-f35a10f287bb",
+      "justTcgNmHoloVariantId": "3e7b9950-262c-5a60-aedf-68e526452991"
     },
     {
       "id": "me4-110",
